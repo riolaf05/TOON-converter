@@ -1,0 +1,8 @@
+# Ignore files
+*.zip
+lambda_package/
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+

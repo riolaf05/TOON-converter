@@ -1,0 +1,3 @@
+# Nessuna dipendenza esterna richiesta
+# Il convertitore TOON è implementato in Python puro senza dipendenze esterne
+
